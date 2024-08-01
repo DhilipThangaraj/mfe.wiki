@@ -9,6 +9,7 @@ CI and CD steps:
 5. set up the ci/cd pipeline (executed through github)
 
 ## Rough diagram to understand the CI and CD Flow
-<img width="1134" alt="Screenshot 2024-08-01 at 7 20 47 PM" src="https://github.com/user-attachments/assets/a5659045-2305-4757-8274-0fb90858cdea">
+
+![image](https://github.com/user-attachments/assets/5118ac78-a63b-493e-834c-049d4bf3ac61)
 
 
