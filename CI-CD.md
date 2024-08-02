@@ -14,4 +14,6 @@ CI and CD steps:
 
 ![image](https://github.com/user-attachments/assets/ef72b05e-5905-4273-bd21-1966a3d34cef)
 
+## How application will connect with aws
+![image](https://github.com/user-attachments/assets/5ff51c55-d93c-49aa-a27a-66caacfe98ab)
 
