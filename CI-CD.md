@@ -17,3 +17,5 @@ CI and CD steps:
 ## How application will connect with aws
 ![image](https://github.com/user-attachments/assets/5ff51c55-d93c-49aa-a27a-66caacfe98ab)
 
+#Note
+Refer the yml file for git ci and cd with aws.
