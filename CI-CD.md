@@ -16,6 +16,9 @@ CI and CD steps:
 
 ## How application will connect with aws
 ![image](https://github.com/user-attachments/assets/5ff51c55-d93c-49aa-a27a-66caacfe98ab)
+## Before automatically pushing the code into git and deploy we should have a process.
+![image](https://github.com/user-attachments/assets/8da33cdc-bf99-4c62-b113-72c03d3a7e70)
+
 
 #Note
 Refer the yml file for git ci and cd with aws.
